@@ -5,7 +5,7 @@ Seed database initialized:
 Model:
 
 ```sh
-product_id, product_description, option, product_url, price, added_on, number_sold, margin, updated_on
+product_id, channel_name, product_description, option, product_url, price, added_on, number_sold, margin, updated_on
 ```
 
 Most information comes from the Wix shop link after AliExpress items added using Modalyst. Margin estimates come from Wix's dashboard from show dashboard>products>find product to sell. Note that when there are many price variants, the margin may apply only to one item so it is approximate.
